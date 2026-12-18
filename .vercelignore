@@ -1,0 +1,13 @@
+# Never upload these with `vercel deploy` (Git deployments use .gitignore).
+**/node_modules
+client/dist
+.vercel
+.env
+.env.*
+server/.env
+server/.env.*
+!server/.env.example
+server/uploads/*
+!server/uploads/.gitkeep
+server/data
+*.log

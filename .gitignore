@@ -1,0 +1,14 @@
+node_modules/
+client/dist/
+.vercel/
+.env
+.env.*
+server/.env
+server/.env.*
+!server/.env.example
+# uploaded presentations and local database files are private data
+server/uploads/*
+!server/uploads/.gitkeep
+server/data/
+*.log
+.DS_Store

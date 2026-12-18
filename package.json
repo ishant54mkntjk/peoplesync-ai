@@ -1,0 +1,19 @@
+{
+  "name": "peoplesync-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PeopleSync AI - AI-powered meeting intelligence and employee knowledge distribution (interview prototype)",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node server/server.js",
+    "dev:server": "node --watch server/server.js",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "node server/scripts/seed.js",
+    "seed:prod": "node server/scripts/seed.js --production",
+    "test:api": "node server/scripts/acceptance-test.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
